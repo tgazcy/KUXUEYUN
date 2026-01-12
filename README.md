@@ -139,7 +139,7 @@ VPS这东西，说到底还是看需求。酷雪云的优势在于北京9929线�
 
 最近他们释放了一些资源，推出了年中优惠活动。如果感兴趣，可以趁着现在价格还不错的时候入手。反正云服务这东西，多一个备用选择总不是坏事。
 
-想了解更多信息或者购买套餐，可以访问:point_right: [酷雪云官网](https://kuxueyun.com/aff.php?aff=101)。他们的Telegram群组是@kxygroup，频道是@kxychannel，有问题也可以直接在群里问。
+想了解更多信息或者购买套餐，可以访问👉 [酷雪云官网](https://kuxueyun.com/aff.php?aff=101)。他们的Telegram群组是@kxygroup，频道是@kxychannel，有问题也可以直接在群里问。
 
 ---
 
